@@ -2193,7 +2193,25 @@
     "53261d7d91e08c49f788",
     "cd2f824ca505b6db6259",
     "328f0ab304938df81b89",
-    "28eb763deaedc0869cd9"
+    "28eb763deaedc0869cd9",
+    "3396cc9f6d6aa5b06757",
+    "6b47a9ddf04718bcf425",
+    "e8087f63e36dd42a4bf1",
+    "3843f0e289f4ef0ab48f",
+    "3c0917f3ad7057bb8f75",
+    "9fea24aa1ac6c5d72959",
+    "02caaedd34a5283934d5",
+    "a009dbdf4dd006bef583",
+    "c9298d32d2581ca6ae8e",
+    "8a54bdb237c0c5e7afb4",
+    "c3c8b0c4ecfba482b35e",
+    "e0f6b9b1e13ea5c42039",
+    "2a4eb257e73389aa78a2",
+    "7246ba98e26d8a590cf9",
+    "d9d1646b41b811bf201e",
+    "76e5777ee945c6945425",
+    "6485ae425663ebc67233",
+    "6224f18f5521080623ee"
   ],
   "titles": [
     [
@@ -5423,6 +5441,15 @@
       "реакци",
       "тайн",
       "тюрьм"
+    ],
+    [
+      "готовност",
+      "камчатк",
+      "муниципалитет",
+      "перевел",
+      "повышенн",
+      "режим",
+      "шесть"
     ]
   ],
   "heads": [
@@ -11952,6 +11979,20 @@
       "тайн",
       "тюрьм",
       "украинц"
+    ],
+    [
+      "tass",
+      "введен",
+      "верси",
+      "готовност",
+      "камчатк",
+      "муниципалитет",
+      "переведен",
+      "повышенн",
+      "режим",
+      "сообщило",
+      "шести",
+      "шесть"
     ]
   ],
   "items": {
@@ -22799,6 +22840,96 @@
       "status": "published",
       "updated_at": "2026-11-30T00:37:40.242503+00:00",
       "reason": ""
+    },
+    "3396cc9f6d6aa5b06757": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:02:02.279608+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "6b47a9ddf04718bcf425": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:02:02.279608+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "e8087f63e36dd42a4bf1": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:02:38.315183+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "3843f0e289f4ef0ab48f": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:02:49.855392+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "3c0917f3ad7057bb8f75": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:03:13.741417+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "9fea24aa1ac6c5d72959": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:04:21.060417+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "02caaedd34a5283934d5": {
+      "status": "published",
+      "updated_at": "2026-11-30T01:05:45.163257+00:00",
+      "reason": ""
+    },
+    "a009dbdf4dd006bef583": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:06:52.503023+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "c9298d32d2581ca6ae8e": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:07:13.077684+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "8a54bdb237c0c5e7afb4": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:07:43.809296+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "c3c8b0c4ecfba482b35e": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:08:06.995798+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "e0f6b9b1e13ea5c42039": {
+      "status": "duplicate",
+      "updated_at": "2026-11-30T01:08:06.996184+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "2a4eb257e73389aa78a2": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:08:31.082410+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "7246ba98e26d8a590cf9": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:09:14.633744+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "d9d1646b41b811bf201e": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:11:47.295844+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "76e5777ee945c6945425": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:12:33.511644+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "6485ae425663ebc67233": {
+      "status": "rejected",
+      "updated_at": "2026-11-30T01:13:05.110060+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "6224f18f5521080623ee": {
+      "status": "duplicate",
+      "updated_at": "2026-11-30T01:13:05.110514+00:00",
+      "reason": "похож на ранее опубликованную новость"
     }
   },
   "events": {
@@ -25344,24 +25475,33 @@
       "sources": [
         "ТАСС"
       ]
+    },
+    "1f72b50490f376f78ab9": {
+      "status": "published",
+      "headline": "Шесть муниципалитетов Камчатки переведены в режим повышенной готовности, сообщило TASS.",
+      "published_at": "2026-11-30T01:05:45.163367+00:00",
+      "sources": [
+        "ТАСС"
+      ]
     }
   },
   "budget": {
     "day": "2026-11-30",
-    "n": 27
+    "n": 45
   },
   "stats": {},
   "last_run": {
-    "at": "2026-11-30T00:37:40.242747+00:00",
+    "at": "2026-11-30T01:13:45.669974+00:00",
     "stats": {
-      "materials_received": 199,
-      "clusters": 183,
-      "duplicates": 1,
-      "published": 2,
-      "age_seconds_total": 2962,
-      "rejected": 4,
-      "llm_requests_local_counter": 27,
-      "duration_seconds": 408.71
+      "materials_received": 193,
+      "clusters": 179,
+      "rejected": 14,
+      "published": 1,
+      "age_seconds_total": 378,
+      "duplicates": 2,
+      "llm_errors": 1,
+      "llm_requests_local_counter": 45,
+      "duration_seconds": 767.48
     }
   },
   "daily_stats": {
@@ -25573,14 +25713,15 @@
       "duration_seconds": 18.36
     },
     "2026-11-30": {
-      "materials_received": 199,
-      "clusters": 183,
-      "duplicates": 1,
-      "published": 2,
-      "age_seconds_total": 2962,
-      "rejected": 4,
-      "llm_requests_local_counter": 27,
-      "duration_seconds": 408.71
+      "materials_received": 193,
+      "clusters": 179,
+      "rejected": 14,
+      "published": 1,
+      "age_seconds_total": 378,
+      "duplicates": 2,
+      "llm_errors": 1,
+      "llm_requests_local_counter": 45,
+      "duration_seconds": 767.48
     }
   }
 }
