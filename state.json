@@ -2417,7 +2417,10 @@
     "f911e5ee80c6ee8fdcc0",
     "c7a13249b4fdab4e8abf",
     "f401073469a26246cb90",
-    "3745de2b156eebbda985"
+    "3745de2b156eebbda985",
+    "4244ce34404215189edb",
+    "cbbe4056adf153d3a2f6",
+    "20128ab78e3710325e85"
   ],
   "titles": [
     [
@@ -24838,6 +24841,21 @@
       "status": "duplicate",
       "updated_at": "2026-12-03T16:33:06.684179+00:00",
       "reason": "похож на ранее опубликованную новость"
+    },
+    "4244ce34404215189edb": {
+      "status": "duplicate",
+      "updated_at": "2026-12-03T22:31:02.969959+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "cbbe4056adf153d3a2f6": {
+      "status": "duplicate",
+      "updated_at": "2026-12-03T22:31:02.969959+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "20128ab78e3710325e85": {
+      "status": "duplicate",
+      "updated_at": "2026-12-03T22:31:02.969959+00:00",
+      "reason": "похож на ранее опубликованную новость"
     }
   },
   "events": {
@@ -27624,13 +27642,14 @@
   },
   "stats": {},
   "last_run": {
-    "at": "2026-12-03T22:01:18.437973+00:00",
+    "at": "2026-12-03T22:31:02.970892+00:00",
     "stats": {
-      "materials_received": 236,
-      "clusters": 226,
+      "materials_received": 229,
+      "clusters": 219,
+      "duplicates": 1,
       "llm_errors": 1,
       "llm_requests_local_counter": 45,
-      "duration_seconds": 18.04
+      "duration_seconds": 15.0
     }
   },
   "daily_stats": {
@@ -27844,11 +27863,12 @@
       "duration_seconds": 19.45
     },
     "2026-12-03": {
-      "materials_received": 236,
-      "clusters": 226,
+      "materials_received": 229,
+      "clusters": 219,
+      "duplicates": 1,
       "llm_errors": 1,
       "llm_requests_local_counter": 45,
-      "duration_seconds": 18.04
+      "duration_seconds": 15.0
     }
   }
 }
