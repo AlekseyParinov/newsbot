@@ -28163,9 +28163,9 @@
   },
   "stats": {},
   "last_run": {
-    "at": "2026-12-04T10:31:09.615825+00:00",
+    "at": "2026-12-04T11:01:20.913144+00:00",
     "stats": {
-      "materials_received": 303,
+      "materials_received": 300,
       "clusters": 282,
       "llm_errors": 1,
       "llm_requests_local_counter": 45,
@@ -28383,7 +28383,7 @@
       "duration_seconds": 15.71
     },
     "2026-12-04": {
-      "materials_received": 303,
+      "materials_received": 300,
       "clusters": 282,
       "llm_errors": 1,
       "llm_requests_local_counter": 45,
