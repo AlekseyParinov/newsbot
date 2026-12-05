@@ -2514,7 +2514,12 @@
     "89e143b93107e307e0ff",
     "ceda148050fa201d905d",
     "0c3a98d439674c792869",
-    "c51b4c8d26d70c795e25"
+    "c51b4c8d26d70c795e25",
+    "6a925f8ca19b111152c9",
+    "9ab7ff4425f8ca00d2c9",
+    "58354c3ce9c25d651308",
+    "d54ebb616be017e2e4fd",
+    "01216e46050500cb7227"
   ],
   "titles": [
     [
@@ -25635,6 +25640,31 @@
       "status": "duplicate",
       "updated_at": "2026-12-05T05:31:02.492941+00:00",
       "reason": "похож на ранее опубликованную новость"
+    },
+    "6a925f8ca19b111152c9": {
+      "status": "duplicate",
+      "updated_at": "2026-12-05T08:01:58.140474+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "9ab7ff4425f8ca00d2c9": {
+      "status": "duplicate",
+      "updated_at": "2026-12-05T08:01:58.140474+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "58354c3ce9c25d651308": {
+      "status": "duplicate",
+      "updated_at": "2026-12-05T08:01:58.140474+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "d54ebb616be017e2e4fd": {
+      "status": "duplicate",
+      "updated_at": "2026-12-05T08:01:58.140474+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "01216e46050500cb7227": {
+      "status": "duplicate",
+      "updated_at": "2026-12-05T08:01:58.140474+00:00",
+      "reason": "похож на ранее опубликованную новость"
     }
   },
   "events": {
@@ -28522,13 +28552,14 @@
   },
   "stats": {},
   "last_run": {
-    "at": "2026-12-05T07:31:01.219312+00:00",
+    "at": "2026-12-05T08:01:58.141227+00:00",
     "stats": {
-      "materials_received": 217,
-      "clusters": 193,
+      "materials_received": 155,
+      "clusters": 144,
+      "duplicates": 1,
       "llm_errors": 1,
       "llm_requests_local_counter": 45,
-      "duration_seconds": 14.02
+      "duration_seconds": 49.61
     }
   },
   "daily_stats": {
@@ -28743,11 +28774,12 @@
       "duration_seconds": 14.27
     },
     "2026-12-05": {
-      "materials_received": 217,
-      "clusters": 193,
+      "materials_received": 155,
+      "clusters": 144,
+      "duplicates": 1,
       "llm_errors": 1,
       "llm_requests_local_counter": 45,
-      "duration_seconds": 14.02
+      "duration_seconds": 49.61
     }
   }
 }
