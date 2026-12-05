@@ -28552,13 +28552,13 @@
   },
   "stats": {},
   "last_run": {
-    "at": "2026-12-05T09:01:12.808290+00:00",
+    "at": "2026-12-05T09:31:01.887823+00:00",
     "stats": {
-      "materials_received": 238,
-      "clusters": 216,
+      "materials_received": 242,
+      "clusters": 221,
       "llm_errors": 1,
       "llm_requests_local_counter": 45,
-      "duration_seconds": 14.7
+      "duration_seconds": 14.54
     }
   },
   "daily_stats": {
@@ -28773,11 +28773,11 @@
       "duration_seconds": 14.27
     },
     "2026-12-05": {
-      "materials_received": 238,
-      "clusters": 216,
+      "materials_received": 242,
+      "clusters": 221,
       "llm_errors": 1,
       "llm_requests_local_counter": 45,
-      "duration_seconds": 14.7
+      "duration_seconds": 14.54
     }
   }
 }
