@@ -2631,7 +2631,11 @@
     "208487adb3efa836dbb7",
     "084a4d61222a08faa841",
     "51f5922ee915c29aa05c",
-    "df060d7cade7b731e93f"
+    "df060d7cade7b731e93f",
+    "8b3c4b2688ee22654941",
+    "350e57800876824fd9ca",
+    "45fa0854691835ff7346",
+    "14b3af374405ba1608a0"
   ],
   "titles": [
     [
@@ -26527,6 +26531,26 @@
       "status": "published",
       "updated_at": "2026-12-07T01:42:15.140966+00:00",
       "reason": ""
+    },
+    "8b3c4b2688ee22654941": {
+      "status": "rejected",
+      "updated_at": "2026-12-07T02:01:38.329733+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "350e57800876824fd9ca": {
+      "status": "duplicate",
+      "updated_at": "2026-12-07T02:01:38.329953+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "45fa0854691835ff7346": {
+      "status": "rejected",
+      "updated_at": "2026-12-07T02:02:00.091355+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "14b3af374405ba1608a0": {
+      "status": "rejected",
+      "updated_at": "2026-12-07T02:03:20.158895+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
     }
   },
   "events": {
@@ -29554,20 +29578,19 @@
   },
   "budget": {
     "day": "2026-12-07",
-    "n": 40
+    "n": 45
   },
   "stats": {},
   "last_run": {
-    "at": "2026-12-07T01:42:15.141202+00:00",
+    "at": "2026-12-07T02:03:20.159639+00:00",
     "stats": {
-      "materials_received": 178,
+      "materials_received": 177,
       "clusters": 166,
-      "published": 2,
-      "age_seconds_total": 13862,
-      "rejected": 17,
-      "duplicates": 3,
-      "llm_requests_local_counter": 40,
-      "duration_seconds": 688.59
+      "rejected": 3,
+      "duplicates": 1,
+      "llm_errors": 1,
+      "llm_requests_local_counter": 45,
+      "duration_seconds": 145.44
     }
   },
   "daily_stats": {
@@ -29782,14 +29805,13 @@
       "duration_seconds": 50.91
     },
     "2026-12-07": {
-      "materials_received": 178,
+      "materials_received": 177,
       "clusters": 166,
-      "published": 2,
-      "age_seconds_total": 13862,
-      "rejected": 17,
-      "duplicates": 3,
-      "llm_requests_local_counter": 40,
-      "duration_seconds": 688.59
+      "rejected": 3,
+      "duplicates": 1,
+      "llm_errors": 1,
+      "llm_requests_local_counter": 45,
+      "duration_seconds": 145.44
     }
   }
 }
