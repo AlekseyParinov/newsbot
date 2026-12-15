@@ -3174,7 +3174,17 @@
     "2e6834150fd6114fc352",
     "b88a4e7e4e4117eca015",
     "2112629118cc2eab13e6",
-    "8e878d074c312b56078f"
+    "8e878d074c312b56078f",
+    "05e019852be11b8a467d",
+    "bcc7994c96aa27874214",
+    "7679be16ab468224574b",
+    "50155d517ffc931d8350",
+    "823369e1a411f3cd9322",
+    "280296f31c818a5a7aeb",
+    "a06e199c1d71b49f6fe4",
+    "4ce58e31d3debe3dc775",
+    "4157e229ba0c940e9fb9",
+    "07bdd324f56561b67cb6"
   ],
   "titles": [
     [
@@ -30576,6 +30586,56 @@
       "status": "published",
       "updated_at": "2026-12-15T01:38:38.501238+00:00",
       "reason": ""
+    },
+    "05e019852be11b8a467d": {
+      "status": "rejected",
+      "updated_at": "2026-12-15T02:11:11.935514+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "bcc7994c96aa27874214": {
+      "status": "rejected",
+      "updated_at": "2026-12-15T02:11:21.353253+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "7679be16ab468224574b": {
+      "status": "rejected",
+      "updated_at": "2026-12-15T02:11:35.268118+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "50155d517ffc931d8350": {
+      "status": "rejected",
+      "updated_at": "2026-12-15T02:11:48.950441+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "823369e1a411f3cd9322": {
+      "status": "rejected",
+      "updated_at": "2026-12-15T02:12:11.019669+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "280296f31c818a5a7aeb": {
+      "status": "rejected",
+      "updated_at": "2026-12-15T02:13:11.405533+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "a06e199c1d71b49f6fe4": {
+      "status": "rejected",
+      "updated_at": "2026-12-15T02:13:59.966287+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "4ce58e31d3debe3dc775": {
+      "status": "rejected",
+      "updated_at": "2026-12-15T02:14:07.415755+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "4157e229ba0c940e9fb9": {
+      "status": "rejected",
+      "updated_at": "2026-12-15T02:14:24.982366+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "07bdd324f56561b67cb6": {
+      "status": "rejected",
+      "updated_at": "2026-12-15T02:14:31.217980+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
     }
   },
   "events": {
@@ -34226,20 +34286,18 @@
   },
   "budget": {
     "day": "2026-12-15",
-    "n": 31
+    "n": 45
   },
   "stats": {},
   "last_run": {
-    "at": "2026-12-15T01:38:38.501456+00:00",
+    "at": "2026-12-15T02:14:31.218922+00:00",
     "stats": {
-      "materials_received": 189,
-      "clusters": 177,
-      "rejected": 2,
-      "published": 2,
-      "age_seconds_total": 2931,
-      "duplicates": 1,
-      "llm_requests_local_counter": 31,
-      "duration_seconds": 469.47
+      "materials_received": 158,
+      "clusters": 154,
+      "rejected": 10,
+      "llm_errors": 1,
+      "llm_requests_local_counter": 45,
+      "duration_seconds": 804.11
     }
   },
   "daily_stats": {
@@ -34453,14 +34511,12 @@
       "duration_seconds": 17.91
     },
     "2026-12-15": {
-      "materials_received": 189,
-      "clusters": 177,
-      "rejected": 2,
-      "published": 2,
-      "age_seconds_total": 2931,
-      "duplicates": 1,
-      "llm_requests_local_counter": 31,
-      "duration_seconds": 469.47
+      "materials_received": 158,
+      "clusters": 154,
+      "rejected": 10,
+      "llm_errors": 1,
+      "llm_requests_local_counter": 45,
+      "duration_seconds": 804.11
     }
   }
 }
