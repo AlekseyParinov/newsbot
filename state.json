@@ -3281,7 +3281,11 @@
     "d37ac545a89cf687ce67",
     "8926980ccf32c7be2b1a",
     "ae514f0b02924e5aa9ff",
-    "fdf9a978c370c991d0d8"
+    "fdf9a978c370c991d0d8",
+    "c565847925abb144e63a",
+    "67e932cb08204c4dc3db",
+    "3eea7e0e729795b6ad84",
+    "e1dcfcbfdc5b86a6d423"
   ],
   "titles": [
     [
@@ -31261,6 +31265,26 @@
       "status": "duplicate",
       "updated_at": "2026-12-16T21:02:09.015619+00:00",
       "reason": "похож на ранее опубликованную новость"
+    },
+    "c565847925abb144e63a": {
+      "status": "duplicate",
+      "updated_at": "2026-12-16T21:31:11.388702+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "67e932cb08204c4dc3db": {
+      "status": "duplicate",
+      "updated_at": "2026-12-16T21:31:11.388702+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "3eea7e0e729795b6ad84": {
+      "status": "duplicate",
+      "updated_at": "2026-12-16T21:31:11.389557+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "e1dcfcbfdc5b86a6d423": {
+      "status": "duplicate",
+      "updated_at": "2026-12-16T21:31:11.389557+00:00",
+      "reason": "похож на ранее опубликованную новость"
     }
   },
   "events": {
@@ -34956,14 +34980,14 @@
   },
   "stats": {},
   "last_run": {
-    "at": "2026-12-16T21:02:09.016517+00:00",
+    "at": "2026-12-16T21:31:11.390713+00:00",
     "stats": {
-      "materials_received": 246,
-      "clusters": 232,
-      "duplicates": 1,
+      "materials_received": 260,
+      "clusters": 243,
+      "duplicates": 2,
       "llm_errors": 1,
       "llm_requests_local_counter": 45,
-      "duration_seconds": 56.0
+      "duration_seconds": 20.62
     }
   },
   "daily_stats": {
@@ -35178,12 +35202,12 @@
       "duration_seconds": 19.45
     },
     "2026-12-16": {
-      "materials_received": 246,
-      "clusters": 232,
-      "duplicates": 1,
+      "materials_received": 260,
+      "clusters": 243,
+      "duplicates": 2,
       "llm_errors": 1,
       "llm_requests_local_counter": 45,
-      "duration_seconds": 56.0
+      "duration_seconds": 20.62
     }
   }
 }
