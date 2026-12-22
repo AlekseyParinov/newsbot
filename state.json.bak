@@ -3616,7 +3616,11 @@
     "bcc502ad669bf602c35a",
     "3b8da76c36563955bd61",
     "ba5467ec38482c22110f",
-    "8e1a41575fb52bc33077"
+    "8e1a41575fb52bc33077",
+    "a929930e35320b6f01c3",
+    "680b8aab5e7b7b9fe4b6",
+    "73c468097a6b07096fd9",
+    "f98916adc151abab5995"
   ],
   "titles": [
     [
@@ -33927,6 +33931,26 @@
       "status": "duplicate",
       "updated_at": "2026-12-22T19:01:24.517939+00:00",
       "reason": "похож на ранее опубликованную новость"
+    },
+    "a929930e35320b6f01c3": {
+      "status": "duplicate",
+      "updated_at": "2026-12-22T20:31:26.100982+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "680b8aab5e7b7b9fe4b6": {
+      "status": "duplicate",
+      "updated_at": "2026-12-22T20:31:26.100982+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "73c468097a6b07096fd9": {
+      "status": "duplicate",
+      "updated_at": "2026-12-22T20:31:26.100982+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "f98916adc151abab5995": {
+      "status": "duplicate",
+      "updated_at": "2026-12-22T20:31:26.100982+00:00",
+      "reason": "похож на ранее опубликованную новость"
     }
   },
   "events": {
@@ -38118,13 +38142,14 @@
   },
   "stats": {},
   "last_run": {
-    "at": "2026-12-22T20:01:24.726548+00:00",
+    "at": "2026-12-22T20:31:26.102419+00:00",
     "stats": {
-      "materials_received": 303,
-      "clusters": 288,
+      "materials_received": 287,
+      "clusters": 272,
+      "duplicates": 1,
       "llm_errors": 1,
       "llm_requests_local_counter": 45,
-      "duration_seconds": 19.93
+      "duration_seconds": 27.28
     }
   },
   "daily_stats": {
@@ -38340,11 +38365,12 @@
       "duration_seconds": 37.31
     },
     "2026-12-22": {
-      "materials_received": 303,
-      "clusters": 288,
+      "materials_received": 287,
+      "clusters": 272,
+      "duplicates": 1,
       "llm_errors": 1,
       "llm_requests_local_counter": 45,
-      "duration_seconds": 19.93
+      "duration_seconds": 27.28
     }
   }
 }
