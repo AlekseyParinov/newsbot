@@ -3636,7 +3636,11 @@
     "9bf0713ef9e67201cda8",
     "9bfac793cc15b146519e",
     "988d8a4340a9652721cd",
-    "edf9ba7c31209853f9f9"
+    "edf9ba7c31209853f9f9",
+    "df2f69dced8bcc03cc2f",
+    "1c7c8ae2763aed809de2",
+    "4b1fd8ffe172a146e3d6",
+    "2db8691679b8d1eb1779"
   ],
   "titles": [
     [
@@ -34058,6 +34062,26 @@
       "status": "published",
       "updated_at": "2026-12-23T01:13:25.478903+00:00",
       "reason": ""
+    },
+    "df2f69dced8bcc03cc2f": {
+      "status": "duplicate",
+      "updated_at": "2026-12-23T05:31:06.746073+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "1c7c8ae2763aed809de2": {
+      "status": "duplicate",
+      "updated_at": "2026-12-23T05:31:06.746073+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "4b1fd8ffe172a146e3d6": {
+      "status": "duplicate",
+      "updated_at": "2026-12-23T05:31:06.746073+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "2db8691679b8d1eb1779": {
+      "status": "duplicate",
+      "updated_at": "2026-12-23T05:31:06.746073+00:00",
+      "reason": "похож на ранее опубликованную новость"
     }
   },
   "events": {
@@ -38261,17 +38285,18 @@
   },
   "budget": {
     "day": "2026-12-23",
-    "n": 44
+    "n": 45
   },
   "stats": {},
   "last_run": {
-    "at": "2026-12-23T05:01:33.332484+00:00",
+    "at": "2026-12-23T05:31:08.845272+00:00",
     "stats": {
-      "materials_received": 210,
-      "clusters": 195,
+      "materials_received": 226,
+      "clusters": 210,
+      "duplicates": 1,
       "llm_errors": 1,
-      "llm_requests_local_counter": 44,
-      "duration_seconds": 29.66
+      "llm_requests_local_counter": 45,
+      "duration_seconds": 15.85
     }
   },
   "daily_stats": {
@@ -38487,11 +38512,12 @@
       "duration_seconds": 18.56
     },
     "2026-12-23": {
-      "materials_received": 210,
-      "clusters": 195,
+      "materials_received": 226,
+      "clusters": 210,
+      "duplicates": 1,
       "llm_errors": 1,
-      "llm_requests_local_counter": 44,
-      "duration_seconds": 29.66
+      "llm_requests_local_counter": 45,
+      "duration_seconds": 15.85
     }
   }
 }
