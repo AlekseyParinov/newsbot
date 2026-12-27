@@ -3842,7 +3842,19 @@
     "af1b89b4cf3535ef814a",
     "a51f00a9df739ba1b0c8",
     "ae486354c0c3bc2a78dc",
-    "328865299876852883aa"
+    "328865299876852883aa",
+    "a83afebbb858ba13924d",
+    "140e99619d94e1c27150",
+    "216d015246968e8f1063",
+    "8799f521bff8a002968a",
+    "b053dddb5c89cf54dc68",
+    "244b206d699b1cae9392",
+    "6873f2dd1a6c53cd1f5c",
+    "5213d4dbbd8dd25e2eb3",
+    "4038308618ad425d8d27",
+    "89f813a91d10018013db",
+    "b432dbf8e2e1b3db027c",
+    "76c8783926b33039249d"
   ],
   "titles": [
     [
@@ -35494,6 +35506,66 @@
       "status": "published",
       "updated_at": "2026-12-27T02:40:36.230280+00:00",
       "reason": ""
+    },
+    "a83afebbb858ba13924d": {
+      "status": "rejected",
+      "updated_at": "2026-12-27T03:02:21.650336+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "140e99619d94e1c27150": {
+      "status": "rejected",
+      "updated_at": "2026-12-27T03:02:21.650336+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "216d015246968e8f1063": {
+      "status": "rejected",
+      "updated_at": "2026-12-27T03:02:21.650336+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "8799f521bff8a002968a": {
+      "status": "duplicate",
+      "updated_at": "2026-12-27T03:02:21.650685+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "b053dddb5c89cf54dc68": {
+      "status": "duplicate",
+      "updated_at": "2026-12-27T03:02:21.650685+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "244b206d699b1cae9392": {
+      "status": "duplicate",
+      "updated_at": "2026-12-27T03:02:21.651281+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "6873f2dd1a6c53cd1f5c": {
+      "status": "duplicate",
+      "updated_at": "2026-12-27T03:02:21.651281+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "5213d4dbbd8dd25e2eb3": {
+      "status": "rejected",
+      "updated_at": "2026-12-27T03:02:44.250834+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "4038308618ad425d8d27": {
+      "status": "rejected",
+      "updated_at": "2026-12-27T03:02:44.250834+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
+    },
+    "89f813a91d10018013db": {
+      "status": "duplicate",
+      "updated_at": "2026-12-27T03:02:44.251190+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "b432dbf8e2e1b3db027c": {
+      "status": "duplicate",
+      "updated_at": "2026-12-27T03:02:44.251190+00:00",
+      "reason": "похож на ранее опубликованную новость"
+    },
+    "76c8783926b33039249d": {
+      "status": "rejected",
+      "updated_at": "2026-12-27T03:03:47.178483+00:00",
+      "reason": "пропуск редактором или отказ фактчека"
     }
   },
   "events": {
@@ -39957,20 +40029,19 @@
   },
   "budget": {
     "day": "2026-12-27",
-    "n": 41
+    "n": 45
   },
   "stats": {},
   "last_run": {
-    "at": "2026-12-27T02:40:36.230623+00:00",
+    "at": "2026-12-27T03:03:47.179891+00:00",
     "stats": {
-      "materials_received": 147,
-      "clusters": 133,
-      "rejected": 4,
-      "duplicates": 4,
-      "published": 2,
-      "age_seconds_total": 4513,
-      "llm_requests_local_counter": 41,
-      "duration_seconds": 584.54
+      "materials_received": 151,
+      "clusters": 135,
+      "rejected": 3,
+      "duplicates": 3,
+      "llm_errors": 1,
+      "llm_requests_local_counter": 45,
+      "duration_seconds": 145.73
     }
   },
   "daily_stats": {
@@ -40186,14 +40257,13 @@
       "duration_seconds": 20.6
     },
     "2026-12-27": {
-      "materials_received": 147,
-      "clusters": 133,
-      "rejected": 4,
-      "duplicates": 4,
-      "published": 2,
-      "age_seconds_total": 4513,
-      "llm_requests_local_counter": 41,
-      "duration_seconds": 584.54
+      "materials_received": 151,
+      "clusters": 135,
+      "rejected": 3,
+      "duplicates": 3,
+      "llm_errors": 1,
+      "llm_requests_local_counter": 45,
+      "duration_seconds": 145.73
     }
   }
 }
